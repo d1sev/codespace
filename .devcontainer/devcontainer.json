@@ -1,0 +1,6 @@
+{
+  "image": "quay.io/fedora/fedora",
+  "features": {
+      "ghcr.io/devcontainers/features/common-utils:2": {}
+  }
+}
